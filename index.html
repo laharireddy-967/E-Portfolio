@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lahari Reddy | E-Portfolio</title>
+    <meta name="description" content="E-Portfolio of Lahari Reddy, Undergraduate Student at REVA University, Data Science enthusiast, and Online Tutor.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Subtle interactive bg grid -->
+    <div class="bg-grid"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
+                    <line x1="8" y1="12" x2="16" y2="12" stroke="currentColor" stroke-width="2" />
+                    <line x1="12" y1="8" x2="12" y2="16" stroke="currentColor" stroke-width="2" />
+                    <circle cx="8" cy="12" r="1.5" fill="currentColor" />
+                    <circle cx="16" cy="12" r="1.5" fill="currentColor" />
+                    <circle cx="12" cy="8" r="1.5" fill="currentColor" />
+                    <circle cx="12" cy="16" r="1.5" fill="currentColor" />
+                </svg>
+                <span>Lahari Reddy</span>
+            </a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Dark/Light Theme Toggle -->
+                <button class="theme-btn" id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <!-- Moon icon for dark mode -->
+                    <svg class="moon-icon" viewBox="0 0 24 24">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                    <!-- Sun icon for light mode -->
+                    <svg class="sun-icon" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" stroke="currentColor" stroke-width="2" />
+                        <line x1="12" y1="21" x2="12" y2="23" stroke="currentColor" stroke-width="2" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="currentColor" stroke-width="2" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="currentColor" stroke-width="2" />
+                        <line x1="1" y1="12" x2="3" y2="12" stroke="currentColor" stroke-width="2" />
+                        <line x1="21" y1="12" x2="23" y2="12" stroke="currentColor" stroke-width="2" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="currentColor" stroke-width="2" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                </button>
+
+                <!-- Mobile menu burger toggle -->
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                    &#x2630;
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">Available for collaborative data science roles</div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="name">Lahari Reddy</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    I am a <span class="typed-text"></span><span class="typed-cursor">|</span>
+                </h2>
+                <p class="hero-desc">
+                    Undergraduate student at REVA University and passionate educator. Leveraging Python and analytical workflows to solve real-world data science problems.
+                </p>
+                <div class="hero-cta">
+                    <a href="#certifications" class="btn btn-primary">
+                        View Certifications
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://www.linkedin.com/in/lahari-reddy-560016372" target="_blank" class="social-icon" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:laharireddy967@gmail.com" class="social-icon" aria-label="Email">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 12.713l-11.985-9.713h23.97l-11.985 9.713zm0 2.574l-12-9.725v15.438h24v-15.438l-12 9.725z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Dynamic Data Science Visual Asset (Interactive SVG) -->
+            <div class="hero-visual">
+                <div class="visual-container">
+                    <svg class="data-science-viz" viewBox="0 0 200 200">
+                        <defs>
+                            <linearGradient id="violet-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.8" />
+                                <stop offset="100%" stop-color="var(--accent-sec)" stop-opacity="0.2" />
+                            </linearGradient>
+                            <linearGradient id="emerald-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="var(--accent-sec)" stop-opacity="0.8" />
+                                <stop offset="100%" stop-color="var(--accent)" stop-opacity="0.2" />
+                            </linearGradient>
+                        </defs>
+                        <!-- Concentric Glow Rings -->
+                        <circle class="glow-ring" cx="100" cy="100" r="75" stroke="url(#violet-glow)" stroke-width="1.5" stroke-dasharray="10 30" fill="none" />
+                        <circle class="glow-ring-reverse" cx="100" cy="100" r="55" stroke="url(#emerald-glow)" stroke-width="1" stroke-dasharray="5 15" fill="none" />
+                        <circle class="glow-ring" cx="100" cy="100" r="35" stroke="rgba(255,255,255,0.05)" stroke-width="0.75" fill="none" />
+
+                        <!-- Data Interconnections (Lines) -->
+                        <line x1="100" y1="40" x2="145" y2="75" stroke="rgba(139, 92, 246, 0.3)" stroke-width="1.5" />
+                        <line x1="145" y1="75" x2="130" y2="140" stroke="rgba(16, 185, 129, 0.3)" stroke-width="1.5" />
+                        <line x1="130" y1="140" x2="70" y2="140" stroke="rgba(255,255,255,0.1)" stroke-width="1.5" />
+                        <line x1="70" y1="140" x2="55" y2="75" stroke="rgba(139, 92, 246, 0.3)" stroke-width="1.5" />
+                        <line x1="55" y1="75" x2="100" y2="40" stroke="rgba(16, 185, 129, 0.3)" stroke-width="1.5" />
+                        
+                        <line x1="100" y1="40" x2="100" y2="100" stroke="rgba(139, 92, 246, 0.4)" stroke-width="1" />
+                        <line x1="145" y1="75" x2="100" y2="100" stroke="rgba(16, 185, 129, 0.4)" stroke-width="1" />
+                        <line x1="130" y1="140" x2="100" y2="100" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
+                        <line x1="70" y1="140" x2="100" y2="100" stroke="rgba(139, 92, 246, 0.4)" stroke-width="1" />
+                        <line x1="55" y1="75" x2="100" y2="100" stroke="rgba(16, 185, 129, 0.4)" stroke-width="1" />
+
+                        <!-- Data Nodes (Glowing dots) -->
+                        <g class="node node-1" transform="translate(0, 0)">
+                            <circle cx="100" cy="40" r="5" fill="var(--accent)" />
+                            <circle cx="100" cy="40" r="10" fill="var(--accent)" opacity="0.2" />
+                        </g>
+                        <g class="node node-2" transform="translate(0, 0)">
+                            <circle cx="145" cy="75" r="5" fill="var(--accent-sec)" />
+                            <circle cx="145" cy="75" r="10" fill="var(--accent-sec)" opacity="0.2" />
+                        </g>
+                        <g class="node node-3" transform="translate(0, 0)">
+                            <circle cx="130" cy="140" r="4" fill="var(--text-primary)" />
+                        </g>
+                        <g class="node node-4" transform="translate(0, 0)">
+                            <circle cx="70" cy="140" r="5" fill="var(--accent)" />
+                            <circle cx="70" cy="140" r="10" fill="var(--accent)" opacity="0.2" />
+                        </g>
+                        <g class="node node-5" transform="translate(0, 0)">
+                            <circle cx="55" cy="75" r="5" fill="var(--accent-sec)" />
+                            <circle cx="55" cy="75" r="10" fill="var(--accent-sec)" opacity="0.2" />
+                        </g>
+                        <!-- Center Core Hub -->
+                        <circle cx="100" cy="100" r="8" fill="var(--text-primary)" />
+                        <circle cx="100" cy="100" r="16" stroke="var(--accent)" stroke-width="1" fill="none" opacity="0.5" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="about-grid">
+            <div class="glass-card about-info">
+                <h3>Driven by Learning & Data</h3>
+                <p>
+                    I am B Lahari Reddy, an undergraduate student at REVA University. My academic journey combines core research and technical skill-building with a dedication to teaching and knowledge sharing.
+                </p>
+                <p>
+                    Through my self-employed role as an Online Tutor, I help students simplify complex topics, reinforcing my own understanding of fundamental logic and computer science concepts. My primary technical focus lies in data analysis, building prediction scripts in Python, and visualizing complex datasets.
+                </p>
+                
+                <div class="highlights-grid">
+                    <div class="highlight-item">
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+                        <div>
+                            <h4>Online Tutoring</h4>
+                            <p>Helping students master core curriculum subjects</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+                        <div>
+                            <h4>Data Visualization</h4>
+                            <p>Translating numbers into interactive visual stories</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card skills-container">
+                <h3>Technical <span>Arsenal</span></h3>
+                
+                <div class="skills-wrapper">
+                    <div class="skills-category-title">Programming & Libraries</div>
+                    <div class="skills-tags">
+                        <div class="skill-tag">Python</div>
+                        <div class="skill-tag">Numpy</div>
+                        <div class="skill-tag">Pandas</div>
+                        <div class="skill-tag">Matplotlib</div>
+                        <div class="skill-tag">Seaborn</div>
+                    </div>
+                </div>
+
+                <div class="skills-wrapper">
+                    <div class="skills-category-title">Core Competencies</div>
+                    <div class="skills-tags">
+                        <div class="skill-tag">Data Science</div>
+                        <div class="skill-tag">Data Visualization</div>
+                        <div class="skill-tag">Business Modeling</div>
+                        <div class="skill-tag">Ideation & Pitching</div>
+                    </div>
+                </div>
+
+                <div class="skills-wrapper">
+                    <div class="skills-category-title">Professional & Interpersonal</div>
+                    <div class="skills-tags">
+                        <div class="skill-tag">Online Teaching</div>
+                        <div class="skill-tag">Curriculum Design</div>
+                        <div class="skill-tag">Collaboration</div>
+                        <div class="skill-tag">Employability</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline (Education & Experience) Section -->
+    <section id="timeline">
+        <h2 class="section-title">My <span>Journey</span></h2>
+        <div class="edu-exp-grid">
+            <!-- Experience Timeline -->
+            <div class="glass-card">
+                <h3 style="font-family: var(--font-heading); font-size: 1.75rem; margin-bottom: 2rem; color: var(--text-primary); display:flex; align-items:center; gap:0.75rem;">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--accent)" style="margin-top:-2px;"><path d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z"/></svg>
+                    Experience
+                </h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-badge"></div>
+                        <div class="timeline-date">Sep 2025 - Present</div>
+                        <h4 class="timeline-title">Undergraduate Student</h4>
+                        <div class="timeline-org">REVA University</div>
+                        <div class="timeline-desc">
+                            Pursuing undergraduate coursework in Bengaluru. Actively participating in tech communities, algorithm hackathons, and structured data workshops.
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-badge"></div>
+                        <div class="timeline-date">Aug 2025 - Present</div>
+                        <h4 class="timeline-title">Online Tutor</h4>
+                        <div class="timeline-org">Self-employed</div>
+                        <div class="timeline-desc">
+                            Delivering virtual instruction to school and college-level students. Customizing lesson guides, explaining foundational analytical methods, and supporting learning workflows.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education Timeline -->
+            <div class="glass-card">
+                <h3 style="font-family: var(--font-heading); font-size: 1.75rem; margin-bottom: 2rem; color: var(--text-primary); display:flex; align-items:center; gap:0.75rem;">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="var(--accent-sec)" style="margin-top:-2px;"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z M5.18 11.5L12 15.22l6.82-3.72V14.5L12 18.22L5.18 14.5v-3z"/></svg>
+                    Education
+                </h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-badge" style="border-color: var(--accent-sec); box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.15)"></div>
+                        <div class="timeline-date">2025 - Present</div>
+                        <h4 class="timeline-title">Bachelor of Technology / Science</h4>
+                        <div class="timeline-org">REVA University</div>
+                        <div class="timeline-desc">
+                            <ul>
+                                <li>Focus on Engineering, Computer Applications, and Analytical Foundations.</li>
+                                <li>Member of campus Google Developer Group (GDG) On Campus.</li>
+                                <li>Participation in collaborative workshops and blockchain research.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications">
+        <h2 class="section-title">Certifications &amp; <span>Achievements</span></h2>
+        <div class="certs-grid">
+            <!-- Cert 1 -->
+            <div class="glass-card cert-card" data-cert="python-ds">
+                <div class="cert-icon-wrapper">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                    </svg>
+                </div>
+                <h3 class="cert-title">Python for Data Science</h3>
+                <div class="cert-issuer">IBM SkillsBuild</div>
+                <div class="cert-meta">
+                    <div class="cert-meta-item">
+                        <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                        20 Hours
+                    </div>
+                    <div class="cert-meta-item">
+                        <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"/></svg>
+                        Apr 2026
+                    </div>
+                </div>
+                <div class="view-cert-link">
+                    Inspect Digital Credential
+                    <svg viewBox="0 0 24 24" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </div>
+            </div>
+
+            <!-- Cert 2 -->
+            <div class="glass-card cert-card" data-cert="data-viz">
+                <div class="cert-icon-wrapper">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/>
+                    </svg>
+                </div>
+                <h3 class="cert-title">Data Visualization with Python</h3>
+                <div class="cert-issuer">IBM SkillsBuild</div>
+                <div class="cert-meta">
+                    <div class="cert-meta-item">
+                        <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                        3 Hours
+                    </div>
+                    <div class="cert-meta-item">
+                        <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"/></svg>
+                        Apr 2026
+                    </div>
+                </div>
+                <div class="view-cert-link">
+                    Inspect Digital Credential
+                    <svg viewBox="0 0 24 24" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </div>
+            </div>
+
+            <!-- Cert 3 -->
+            <div class="glass-card cert-card" data-cert="ignite-india">
+                <div class="cert-icon-wrapper">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 11.55C9.64 9.35 6.48 8 3 8v11c3.48 0 6.64 1.35 9 3.55 2.36-2.2 5.52-3.55 9-3.55V8c-3.48 0-6.64 1.35-9 3.55zM12 2c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z"/>
+                    </svg>
+                </div>
+                <h3 class="cert-title">Ignite India 5.0 Program</h3>
+                <div class="cert-issuer">Wadhwani Foundation</div>
+                <div class="cert-meta">
+                    <div class="cert-meta-item">
+                        <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                        42 Hours
+                    </div>
+                    <div class="cert-meta-item">
+                        <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"/></svg>
+                        Jan 2026
+                    </div>
+                </div>
+                <div class="view-cert-link">
+                    Inspect Digital Credential
+                    <svg viewBox="0 0 24 24" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </div>
+            </div>
+
+            <!-- Cert 4 -->
+            <div class="glass-card cert-card" data-cert="job-ready">
+                <div class="cert-icon-wrapper">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/>
+                    </svg>
+                </div>
+                <h3 class="cert-title">Employability Skills - JobReady</h3>
+                <div class="cert-issuer">Wadhwani Foundation</div>
+                <div class="cert-meta">
+                    <div class="cert-meta-item">
+                        <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                        113 Hours
+                    </div>
+                    <div class="cert-meta-item">
+                        <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"/></svg>
+                        Jun 2025
+                    </div>
+                </div>
+                <div class="view-cert-link">
+                    Inspect Digital Credential
+                    <svg viewBox="0 0 24 24" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </div>
+            </div>
+
+            <!-- Cert 5 -->
+            <div class="glass-card cert-card" data-cert="hack-algo">
+                <div class="cert-icon-wrapper">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                    </svg>
+                </div>
+                <h3 class="cert-title">HACK.ALGO Participant</h3>
+                <div class="cert-issuer">GDG On Campus REVA University</div>
+                <div class="cert-meta">
+                    <div class="cert-meta-item">
+                        <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                        24 Hours
+                    </div>
+                    <div class="cert-meta-item">
+                        <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z"/></svg>
+                        Apr 2026
+                    </div>
+                </div>
+                <div class="view-cert-link">
+                    Inspect Digital Credential
+                    <svg viewBox="0 0 24 24" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Let's Collaborate</h3>
+                <p class="contact-info-desc">
+                    Feel free to reach out if you have tutoring opportunities, data analysis collaboration concepts, or standard inquiries. I will get back to you as soon as possible.
+                </p>
+                <div class="contact-details">
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        </div>
+                        <div class="contact-method-detail">
+                            <h4>Email</h4>
+                            <p><a href="mailto:laharireddy967@gmail.com">laharireddy967@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                        </div>
+                        <div class="contact-method-detail">
+                            <h4>LinkedIn</h4>
+                            <p><a href="https://www.linkedin.com/in/lahari-reddy-560016372" target="_blank">lahari-reddy-560016372</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        </div>
+                        <div class="contact-method-detail">
+                            <h4>Location</h4>
+                            <p>REVA University, Bengaluru, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form Card -->
+            <div class="glass-card">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="form-name">Full Name</label>
+                            <input type="text" id="form-name" class="form-input" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Email Address</label>
+                            <input type="email" id="form-email" class="form-input" placeholder="name@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-subject">Subject</label>
+                        <input type="text" id="form-subject" class="form-input" placeholder="Project collaboration..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-message">Message</label>
+                        <textarea id="form-message" class="form-input" placeholder="Type your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="justify-content: center; width: 100%;">
+                        Send Message
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <a href="#hero" class="footer-logo">
+                <span>Lahari Reddy</span>
+            </a>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/lahari-reddy-560016372" target="_blank" class="social-icon">
+                    <svg viewBox="0 0 24 24" width="20" height="20">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                </a>
+                <a href="mailto:laharireddy967@gmail.com" class="social-icon">
+                    <svg viewBox="0 0 24 24" width="20" height="20">
+                        <path d="M12 12.713l-11.985-9.713h23.97l-11.985 9.713zm0 2.574l-12-9.725v15.438h24v-15.438l-12 9.725z"/>
+                    </svg>
+                </a>
+            </div>
+            <p class="footer-copy">
+                &copy; 2026 Lahari Reddy. All rights reserved. Created for educational portfolio.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Interactive Digital Certificate Modal -->
+    <div class="modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="m-course">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close" aria-label="Close Modal">
+                <svg viewBox="0 0 24 24">
+                    <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2" />
+                    <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2" />
+                </svg>
+            </button>
+            
+            <!-- Dynamic Certificate SVG/HTML Graphic representation -->
+            <div class="cert-mockup">
+                <div class="cert-mockup-header">
+                    <div class="cert-org-logo" id="m-issuer">ORGANIZATION</div>
+                    <div class="cert-org-sub">Professional Qualification</div>
+                </div>
+                <div class="cert-mockup-body">
+                    <div class="cert-mockup-title">Certificate of Completion</div>
+                    <div class="cert-mockup-presented">This certificate is proudly presented to</div>
+                    <div class="cert-recipient-name" id="m-recipient">Lahari Reddy</div>
+                    <div class="cert-mockup-purpose">for successfully completing the coursework requirements for</div>
+                    <div class="cert-course-name" id="m-course">Course Name</div>
+                </div>
+                <div class="cert-mockup-footer">
+                    <div class="cert-signature-block">
+                        <div class="cert-signature" id="m-signature">Signature</div>
+                        <div class="cert-signer" id="m-signer-title">Title</div>
+                    </div>
+                    <div class="cert-stamp"></div>
+                </div>
+            </div>
+            
+            <!-- Metadata details sidebar of credentials -->
+            <div class="cert-details-sidebar">
+                <h3>Credential Verification Info</h3>
+                <div class="cert-details-grid">
+                    <div>
+                        <div class="cert-details-label">Issuer Organization</div>
+                        <div class="cert-details-val" id="d-issuer">-</div>
+                    </div>
+                    <div>
+                        <div class="cert-details-label">Recipient Name</div>
+                        <div class="cert-details-val" id="d-recipient">-</div>
+                    </div>
+                    <div>
+                        <div class="cert-details-label">Training Duration</div>
+                        <div class="cert-details-val" id="d-hours">-</div>
+                    </div>
+                    <div>
+                        <div class="cert-details-label">Date of Completion</div>
+                        <div class="cert-details-val" id="d-date">-</div>
+                    </div>
+                    <div style="grid-column: span 2;">
+                        <div class="cert-details-label">Credential Verification ID</div>
+                        <div class="cert-details-val" id="d-cred-id" style="font-family: monospace; font-size: 0.85rem; letter-spacing: 0.5px;">-</div>
+                    </div>
+                    <div style="grid-column: span 2;">
+                        <div class="cert-details-label" style="margin-bottom: 0.5rem;">Skills Demonstrated & Verified</div>
+                        <div class="skills-tags" id="d-skills">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Form Submission Popup Alert -->
+    <div class="submit-popup" id="submit-popup">
+        <div class="submit-popup-icon">
+            <svg viewBox="0 0 24 24">
+                <polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+        <div class="submit-popup-text">
+            <h4>Message Transmitted!</h4>
+            <p>Thank you. Lahari will contact you soon.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
